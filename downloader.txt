@@ -1,1 +1,16 @@
-Put your malware here.
+# You have tripped an alarm
+
+# installing malware now
+<pretend this is initial access malware code>
+
+# Pulling system information including your computer name and IP address.
+<pretend this is system info code>
+
+# Installing keylogger
+<pretend this is keylogger code>
+
+# Uploading system info and keystrokes to C2 server
+<pretend this is uploading acquired data to C2 server code>
+
+#  I am coming for you. I will find you. I will end you.
+
